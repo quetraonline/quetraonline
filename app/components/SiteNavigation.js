@@ -227,7 +227,6 @@ export default function SiteNavigation({ active = "home" }) {
             aria-label="Ana menü"
           >
             <a className={active === "home" ? "active" : ""} href="/" onClick={() => setOpen(false)}><svg className="site-menu-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z" /></svg><span>Ana Sayfa</span></a>
-            <a className={active === "blog" ? "active" : ""} href="/blog" onClick={() => setOpen(false)}><svg className="site-menu-item-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5Z"/><path d="M7.5 8h9M7.5 12h9M7.5 16h5"/></svg><span>Blog</span></a>
             <a className={active === "contact" ? "active" : ""} href="/iletisim" onClick={() => setOpen(false)}><svg className="site-menu-item-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 7 9 6 9-6" /></svg><span>İletişim</span></a>
           </nav>
         </div>
